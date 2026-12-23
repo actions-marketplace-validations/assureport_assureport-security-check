@@ -74,7 +74,7 @@ Nothing is stored beyond AssurePort's standard anonymous request log.
 ## Want the full picture?
 
 Surface checks find the front-door basics. A real assessment goes deep: OWASP Top 10,
-authentication & access-control (BOLA/IDOR), SSRF, business-logic flaws — each with a working,
+authentication & access-control (BOLA/IDOR), SSRF and injection — each confirmed finding with a working,
 exploit-verified proof-of-concept, and every finding mapped to **GDPR / ISO 27001 / SOC 2 /
 PCI-DSS**.
 
