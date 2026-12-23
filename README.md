@@ -78,7 +78,7 @@ authentication & access-control (BOLA/IDOR), SSRF, business-logic flaws — each
 exploit-verified proof-of-concept, and every finding mapped to **GDPR / ISO 27001 / SOC 2 /
 PCI-DSS**.
 
-**AssurePort** runs that assessment with AI agents, built and hosted entirely in the **EU**.
+**AssurePort** runs that assessment with AI agents. Results are stored in the EU; AI analysis runs at Anthropic in the United States.
 
 ### → [Start at assureport.com](https://assureport.com)
 - 🧰 **15 free tools** (incl. the ones this Action uses): https://assureport.com/tools.html
